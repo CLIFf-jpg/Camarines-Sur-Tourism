@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tourist Destinations – Camarines Sur Tourism</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/camsurstyle.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-dark cs-navbar">
+    <div class="container">
+      <a class="navbar-brand cs-brand" href="index.html">
+        <img src="image/Ph_seal_camarines_sur.png" alt="CamSur Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+        CamSur Tourism
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="destination.html">Destination</a></li>
+          <li class="nav-item"><a class="nav-link" href="culture.html">Culture</a></li>
+          <li class="nav-item"><a class="nav-link" href="food.html">Food</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="tips.html">Travel Tips</a></li>
+          <li class="nav-item"><a class="nav-link" href="inquiry.html">Inquiry</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- PAGE HERO -->
+<section class="hero-section position-relative overflow-hidden" style="min-height: 300px;">
+  <img src="image\CaramoanIsland.jpg" alt="Camarines Sur Watersports and Nature" class="hero-img-bg position-absolute w-100 h-100 top-0 start-0" style="object-fit: cover;">
+  
+  <div class="hero-overlay position-absolute w-100 h-100 top-0 start-0" style="background: rgba(0,0,0,0.4);"></div>
+  <div class="container hero-content text-center position-relative py-5" style="color:white; z-index: 2;">
+    <span class="hero-badge">Explore CamSur</span>
+    <h1 class="mt-2">Tourist Destinations</h1>
+    <p>From white-sand islands to misty mountain peaks — discover every corner of Camarines Sur.</p>
+  </div>
+</section>
+
+
+<!-- DESTINATION CARDS GRID -->
+<section class="py-5" style="background:#fff;">
+  <div class="container">
+    <div class="row g-4" id="destGrid">
+
+      <!-- 1. Caramoan Islands -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Island" data-name="caramoan islands caramoan">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image/CaramoanIsland.jpg" alt="Caramoan Islands" loading="lazy">
+            <span class="dest-cat-badge badge-island">🏝️ Island</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Caramoan, Camarines Sur</p>
+            <h3 class="dest-card-title">Caramoan Islands</h3>
+            <p class="dest-card-desc">Dramatic limestone karst formations, powdery white-sand beaches, and crystal-clear lagoons — the Survivor filming location that captivates every visitor.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ ₱50–100 env. fee</span>
+              <span class="dest-meta-item">🕐 Open daily</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(0)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. CWC -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Adventure" data-name="cwc camsur watersports complex pili">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image/CWC.jpg" alt="CamSur Watersports Complex" loading="lazy">
+            <span class="dest-cat-badge badge-adventure">🎯 Adventure</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Pili, Camarines Sur</p>
+            <h3 class="dest-card-title">CamSur Watersports Complex</h3>
+            <p class="dest-card-desc">Asia's premier cable wakeboarding park. Host to international competitions, surf wave pools, and world-class resort facilities for all skill levels.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ ₱100 grounds</span>
+              <span class="dest-meta-item">🕐 8AM – 6PM</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(1)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Mount Isarog -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Mountain" data-name="mount isarog natural park pili naga">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image/MT.ISAROG.jpg" alt="Mount Isarog Natural Park" loading="lazy">
+            <span class="dest-cat-badge badge-mountain">⛰️ Mountain</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Pili / Naga City, Camarines Sur</p>
+            <h3 class="dest-card-title">Mount Isarog Natural Park</h3>
+            <p class="dest-card-desc">A dormant stratovolcano and protected natural park rich in endemic wildlife, biodiversity, and scenic trekking trails. Home to Philippine Cockatoo and Malabsay Falls.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ ₱50 entrance</span>
+              <span class="dest-meta-item">🕐 6AM – 4PM</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(2)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Naga Cathedral -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Historical Site" data-name="naga cathedral historical heritage naga city">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image/Naga Metro Cathedral 2.jpg" alt="Naga Metropolitan Cathedral" loading="lazy">
+            <span class="dest-cat-badge badge-historical">🏛️ Historical</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Naga City, Camarines Sur</p>
+            <h3 class="dest-card-title">Naga Metropolitan Cathedral</h3>
+            <p class="dest-card-desc">The spiritual heart of Bicol — a magnificent 16th-century cathedral and the center of the grand Peñafrancia Festival, one of Asia's biggest religious celebrations.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ Free</span>
+              <span class="dest-meta-item">🕐 5AM – 9PM</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(3)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Hot Spring -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Hot Spring" data-name="hot spring resort iriga city">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image/hotspring1.jpg" alt="Hot Spring Resort" loading="lazy">
+            <span class="dest-cat-badge badge-hotspring">♨️ Hot Spring</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Iriga City, Camarines Sur</p>
+            <h3 class="dest-card-title">Nabua Hot Spring Resort</h3>
+            <p class="dest-card-desc">Natural thermal spring pools nestled in the lush Bicol landscape. A perfect retreat for relaxation, wellness, and nature therapy after a day of exploring.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ ₱80–150</span>
+              <span class="dest-meta-item">🕐 7AM – 7PM</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(4)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Naga City -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Historical Site" data-name="naga city heritage district history culture">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image/nagaC.jpg" alt="Naga City" loading="lazy">
+            <span class="dest-cat-badge badge-historical">🏛️ Historical</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Naga City, Camarines Sur</p>
+            <h3 class="dest-card-title">Naga City Heritage District</h3>
+            <p class="dest-card-desc">The "Heart of Bicol" — a vibrant city blending Spanish colonial heritage, authentic Bicolano cuisine, lively markets, and deep-rooted cultural traditions.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ Free (most sites)</span>
+              <span class="dest-meta-item">🕐 Open daily</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(5)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Malabsay Falls -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Waterfall" data-name="malabsay falls waterfall pili mount isarog">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image\falls.jpg" alt="Malabsay Falls" loading="lazy">
+            <span class="dest-cat-badge badge-waterfall">💧 Waterfall</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Pili, Camarines Sur</p>
+            <h3 class="dest-card-title">Malabsay Falls</h3>
+            <p class="dest-card-desc">A majestic multi-tier waterfall inside Mount Isarog Natural Park, cascading over moss-covered rocks into a cool, refreshing swimming pool deep in the rainforest.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ ₱50 + guide fee</span>
+              <span class="dest-meta-item">🕐 6AM – 4PM</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(6)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 8. Goa Beach -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Beach" data-name="goa beach tamblobog naga beach">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image\beach1.jpg" alt="Goa Beach" loading="lazy">
+            <span class="dest-cat-badge badge-beach">🏖️ Beach</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Goa, Camarines Sur</p>
+            <h3 class="dest-card-title">Tambobog Beach</h3>
+            <p class="dest-card-desc">A peaceful black-sand beach lined with coconut palms and gentle Pacific waves. Ideal for swimming, picnics, and watching spectacular sunsets with the locals.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ ₱30–50</span>
+              <span class="dest-meta-item">🕐 Open daily</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(7)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 9. Shrine of OLP -->
+      <div class="col-sm-6 col-lg-4 dest-col" data-cat="Historical Site" data-name="shrine our lady peñafrancia naga basilica">
+        <div class="dest-card h-100">
+          <div class="dest-card-img-wrap">
+            <img src="image\photo1.jpg" alt="Peñafrancia Shrine" loading="lazy">
+            <span class="dest-cat-badge badge-historical">🏛️ Historical</span>
+          </div>
+          <div class="dest-card-body">
+            <p class="dest-card-location">📍 Naga City, Camarines Sur</p>
+            <h3 class="dest-card-title">Shrine of Our Lady of Peñafrancia</h3>
+            <p class="dest-card-desc">The beloved minor basilica dedicated to the patron image of Bicol, drawing millions of devotees each September for the grand Peñafrancia Fluvial Procession.</p>
+            <div class="dest-card-meta">
+              <span class="dest-meta-item">🎟️ Free</span>
+              <span class="dest-meta-item">🕐 5AM – 9PM</span>
+            </div>
+            <button class="btn btn-view-details w-100 mt-3"
+              onclick="openDestModal(8)">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- No Results Message -->
+    <div id="noResults" class="text-center py-5" style="display:none;">
+      <div style="font-size:3rem; margin-bottom:12px;">🗺️</div>
+      <h5 style="color:#6b7280; font-family:'Playfair Display',serif;">No destinations found</h5>
+      <p style="color:#9ca3af; font-size:14px;">Try a different category or search term.</p>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FOOTER -->
+<footer class="cs-footer">
+  <div class="container">
+    <div class="row align-items-center gy-2">
+      <div class="col-md-6 text-center text-md-start">
+        <span class="footer-brand">🌺 CamSur Tourism</span>
+        <p class="footer-sub">
+          An educational showcase of Camarines Sur's premier destinations, 
+          from the world-class CWC wakeboarding to the pristine Caramoan Islands. 
+          Bicol Region, Philippines.
+        </p>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="inquiry.html">Inquiry</a>
+        </div>
+        <p class="footer-copy">© 2026 Camarines Sur Tourism | Student Project</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ DETAILS MODAL ═══ -->
+<div class="modal fade" id="destModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+    <div class="modal-content dest-modal-content">
+      <div class="modal-header dest-modal-header">
+        <div>
+          <span id="modalCatBadge" class="dest-cat-badge me-2"></span>
+          <small id="modalLocation" class="text-white-50" style="font-size:12px;"></small>
+        </div>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-0">
+        <img id="modalImg" src="" alt="" class="dest-modal-img">
+        <div class="p-4">
+          <h2 id="modalTitle" class="dest-modal-title mb-2"></h2>
+          <p id="modalDesc" class="dest-modal-desc mb-4"></p>
+
+          <div class="row g-3 mb-4" id="modalMetaRow">
+            <div class="col-sm-4">
+              <div class="dest-modal-meta-card">
+                <div class="dest-modal-meta-icon">🎟️</div>
+                <div class="dest-modal-meta-label">Entrance Fee</div>
+                <div class="dest-modal-meta-val" id="modalFee">—</div>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="dest-modal-meta-card">
+                <div class="dest-modal-meta-icon">🕐</div>
+                <div class="dest-modal-meta-label">Opening Hours</div>
+                <div class="dest-modal-meta-val" id="modalHours">—</div>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="dest-modal-meta-card">
+                <div class="dest-modal-meta-icon">📅</div>
+                <div class="dest-modal-meta-label">Best Time</div>
+                <div class="dest-modal-meta-val" id="modalBestTime">—</div>
+              </div>
+            </div>
+          </div>
+
+          <h6 class="dest-modal-section-label">Activities</h6>
+          <div id="modalActivities" class="d-flex flex-wrap gap-2 mb-4"></div>
+
+          <h6 class="dest-modal-section-label">Tips for Visitors</h6>
+          <p id="modalTips" class="dest-modal-tips-text"></p>
+        </div>
+      </div>
+      <div class="modal-footer border-0">
+        <a href="inquiry.html" class="btn btn-primary-cs">Plan a Visit</a>
+        <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

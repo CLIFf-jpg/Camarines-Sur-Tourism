@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Culture – Camarines Sur Tourism</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style/camsurstyle.css">
+  <style>
+    .dest-hero-culture { background: #5c2d0a; }
+    .tip-card { background:#fff; border:1px solid #e8ecef; border-radius:10px; padding:16px; display:flex; gap:12px; align-items:flex-start; }
+    .tip-icon { font-size:22px; flex-shrink:0; }
+    .tip-title { font-weight:600; font-size:13px; color:#0a2342; margin-bottom:3px; }
+    .tip-desc { font-size:12px; color:#6b7280; line-height:1.6; }
+    .category-nav { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px; }
+    .cat-link { background:#fff; border:1.5px solid #e5e7eb; color:#374151; padding:7px 18px; border-radius:20px; font-size:13px; font-weight:500; text-decoration:none; transition:all 0.2s; }
+    .cat-link:hover { background:#0096C7; border-color:#0096C7; color:#fff; }
+    .festival-card {
+      background: #fff; border: 1px solid #e8ecef; border-radius: 14px;
+      overflow: hidden; height: 100%; transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .festival-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
+    .festival-banner-img {
+      height: 180px; width: 100%; overflow: hidden;
+    }
+    .festival-banner-img img {
+      width: 100%; height: 100%; object-fit: cover;
+    }
+    .festival-body { padding: 20px; }
+    .festival-month {
+      font-size: 11px; color: #b35a1f; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px;
+    }
+    .festival-name {
+      font-family: 'Playfair Display', serif; font-size: 18px;
+      font-weight: 700; color: #0a2342; margin-bottom: 6px;
+    }
+    .festival-loc { font-size: 12px; color: #0096C7; margin-bottom: 10px; }
+    .festival-desc { font-size: 13px; color: #6b7280; line-height: 1.7; }
+    .food-row-card {
+      background: #fff; border: 1px solid #e8ecef; border-radius: 12px;
+      padding: 18px 20px; display: flex; gap: 16px; align-items: center; height: 100%;
+    }
+    .food-row-emoji { font-size: 36px; flex-shrink: 0; }
+    .food-row-name { font-weight: 600; font-size: 14px; color: #0a2342; margin-bottom: 3px; }
+    .food-row-desc { font-size: 12px; color: #6b7280; line-height: 1.5; }
+    .heritage-card {
+      background: #fff; border: 1px solid #e8ecef; border-radius: 12px;
+      padding: 20px; text-align: center; height: 100%;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .heritage-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+    .heritage-icon { font-size: 30px; margin-bottom: 10px; }
+    .heritage-title { font-weight: 600; font-size: 14px; color: #0a2342; margin-bottom: 5px; }
+    .heritage-desc { font-size: 12px; color: #6b7280; line-height: 1.6; }
+  </style>
+</head>
+<body>
+
+<header class="sticky-top">
+  <nav class="navbar navbar-expand-lg navbar-dark cs-navbar">
+    <div class="container">
+      <a class="navbar-brand cs-brand" href="index.html">
+        <img src="image/Ph_seal_camarines_sur.png" alt="CamSur Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+        CamSur Tourism
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="destination.html">Destination</a></li>
+            <li class="nav-item"><a class="nav-link active" href="culture.html">Culture</a></li>
+            <li class="nav-item"><a class="nav-link" href="food.html">Food</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+            <li class="nav-item"><a class="nav-link" href="tips.html">Travel Tips</a></li>
+            <li class="nav-item"><a class="nav-link" href="inquiry.html">Inquiry</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero-section position-relative overflow-hidden">
+  <img src="image/Naga Metro Cathedral 2.jpg" alt="Camarines Sur Culture and Heritage" class="hero-img-bg position-absolute w-100 h-100 top-0 start-0" style="object-fit: cover;">
+  <div class="hero-overlay position-absolute w-100 h-100 top-0 start-0" style="background: rgba(0,0,0,0.45);"></div>
+  <div class="container hero-content text-center position-relative py-5" style="color:white; z-index: 2;">
+    <span class="hero-badge">⛪ Festivals and Culture</span>
+    <h1 class="mt-2">Culture of Camarines Sur</h1>
+    <p>Experience the rich heritage, religious traditions, vibrant festivals, and authentic cuisine of the Bikolano people.</p>
+  </div>
+</section>
+
+<section class="py-5" style="background:#f7f5f2;">
+  <div class="container">
+
+    <!-- FEATURED: NAGA CITY -->
+    <div class="row g-4 mb-5 align-items-center">
+      <div class="col-lg-6">
+        <div style="border-radius:16px; height:320px; overflow:hidden;">
+          <img src="image\nagaC.jpg" alt="Naga City Heritage Site" style="width:100%; height:100%; object-fit:cover;">
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <span class="section-badge">Featured Destination</span>
+        <h2 class="section-title">Naga City</h2>
+        <p class="dest-card-location">📍 Naga City, Camarines Sur</p>
+        <p class="section-text">
+          Naga City is the heart of Camarines Sur and the cultural, commercial, and religious center of the Bicol Region. Known as the "Heart of Bicol," it is home to the revered image of Our Lady of Peña Francia — patron saint of the Bicolanos — and is the site of the famous Peñafrancia Festival every September.
+        </p>
+        <p class="section-text mt-2">
+          The city is rich in heritage architecture, museums, universities, and cultural landmarks. Strolling through its streets reveals centuries of Spanish colonial history blended with vibrant modern Filipino culture.
+        </p>
+        <a href="inquiry.html" class="btn btn-primary-cs mt-3">Plan a Visit</a>
+      </div>
+    </div>
+
+    <!-- FESTIVALS -->
+    <div class="mb-4">
+      <span class="section-badge">Festivals</span>
+      <h2 class="section-title">Festivals of Camarines Sur</h2>
+      <p class="section-text mb-4">CamSur's festivals are among the most vibrant and deeply rooted in faith and community celebration in the Philippines.</p>
+    </div>
+
+    <div class="row g-4 mb-5">
+
+      <div class="col-12 col-md-6">
+        <div class="festival-card">
+          <div class="festival-banner-img">
+            <img src="image\festival.jpg" alt="Peñafrancia Festival">
+          </div>
+          <div class="festival-body">
+            <div class="festival-month">September · Annual</div>
+            <div class="festival-name">Peñafrancia Festival</div>
+            <div class="festival-loc">📍 Naga City, Camarines Sur</div>
+            <div class="festival-desc">
+              One of the largest religious festivals in Asia, the Peñafrancia Festival honors Our Lady of Peña Francia. The grand highlight is the <strong>Translacion</strong> — a massive fluvial procession along the Bicol River where devotees wade in the water to accompany the image of the Virgin back to her shrine. Millions of pilgrims attend each year.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="festival-card">
+          <div class="festival-banner-img">
+            <img src="image\festival2.jpg" alt="Kaogma Festival">
+          </div>
+          <div class="festival-body">
+            <div class="festival-month">May · Annual</div>
+            <div class="festival-name">Kaogma Festival</div>
+            <div class="festival-loc">📍 Naga City, Camarines Sur</div>
+            <div class="festival-desc">
+              The Kaogma Festival ("beautiful" in Bikolano) celebrates the founding anniversary of Naga City. It features colorful street dancing, cultural shows, trade fairs, and parades. Local communities dress in traditional costumes to showcase the rich arts, crafts, and history of the province in a week-long celebration.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="festival-card">
+          <div class="festival-banner-img">
+            <img src="image\festival3.jpg" alt="Pineapple Festival">
+          </div>
+          <div class="festival-body">
+            <div class="festival-month">June · Annual</div>
+            <div class="festival-name">Pineapple Festival</div>
+            <div class="festival-loc">📍 Del Gallego, Camarines Sur</div>
+            <div class="festival-desc">
+              Del Gallego celebrates its status as a major pineapple-producing municipality with a colorful harvest festival. The event features street dancing, pineapple-themed costumes, exhibits, and local delicacies made from the prized fruit.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <div class="festival-card">
+          <div class="festival-banner-img">
+            <img src="image/festival4.jpeg" alt="Abaca Festival">
+          </div>
+          <div class="festival-body">
+            <div class="festival-month">Various · Annual</div>
+            <div class="festival-name">Abaca Festival</div>
+            <div class="festival-loc">📍 Various Municipalities</div>
+            <div class="festival-desc">
+              Celebrating the province's abaca (Manila hemp) industry, this festival highlights traditional weaving, handicraft exhibits, and cultural performances that honor the skill and artistry of local weavers and farmers.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+  </div>
+</section>
+
+
+
+<footer class="cs-footer">
+  <div class="container">
+    <div class="row align-items-center gy-2">
+      <div class="col-md-6 text-center text-md-start">
+        <span class="footer-brand">🌺 CamSur Tourism</span>
+        <p class="footer-sub">
+          An educational showcase of Camarines Sur's premier destinations, 
+          from the world-class CWC wakeboarding to the pristine Caramoan Islands. 
+          Bicol Region, Philippines.
+        </p>
+      </div>
+      <div class="col-md-6 text-center text-md-end">
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="inquiry.html">Inquiry</a>
+        </div>
+        <p class="footer-copy">© 2026 Camarines Sur Tourism | Student Project</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
